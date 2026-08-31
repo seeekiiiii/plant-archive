@@ -1,0 +1,428 @@
+{
+  "app": {
+    "name": "Plant Archive",
+    "tagline": "个人数字植物档案馆",
+    "footer": "数据保存在本机浏览器中"
+  },
+  "nav": {
+    "plants": "植物",
+    "newPlant": "新增植物",
+    "settings": "设置"
+  },
+  "common": {
+    "loading": "加载中…",
+    "loadError": "读取数据失败，请重试",
+    "cancel": "取消",
+    "close": "关闭",
+    "working": "处理中…",
+    "unspecified": "未指定",
+    "pendingResearch": "待查证"
+  },
+  "plants": {
+    "subtitle": "与我们一起生活的植物",
+    "title": "我的植物",
+    "filter": {
+      "space": "按位置筛选",
+      "allSpaces": "全部位置",
+      "safety": "按安全性筛选",
+      "allSafety": "全部安全性"
+    },
+    "sortLabel": "排序",
+    "sort": {
+      "name": "名称",
+      "recentlyAdded": "最近添加",
+      "recentlyUpdated": "最近更新"
+    },
+    "view": {
+      "grid": "网格",
+      "list": "列表"
+    },
+    "empty": {
+      "title": "还没有植物档案",
+      "hint": "从花卉市场带回一株新植物时，为它建立第一份档案。"
+    },
+    "noResult": "没有符合当前筛选的植物"
+  },
+  "plant": {
+    "space": "位置",
+    "spaceUnassigned": "未指定位置",
+    "petSafety": {
+      "unknown": "安全性待查证",
+      "safe": "对宠物安全",
+      "unsafe": "对宠物有风险"
+    },
+    "toxicity": {
+      "none": "无毒",
+      "mild": "轻微",
+      "moderate": "中等",
+      "severe": "严重",
+      "unknown": "未知"
+    },
+    "lifeStage": {
+      "seedling": "幼苗",
+      "juvenile": "幼株",
+      "mature": "成株",
+      "flowering": "花期",
+      "dormant": "休眠",
+      "unknown": "未知"
+    },
+    "field": {
+      "commonName": "常用名",
+      "nickname": "昵称",
+      "scientificName": "学名",
+      "cultivar": "品种",
+      "acquiredDate": "获得日期",
+      "source": "来源",
+      "purchasePrice": "购买价格",
+      "purchaseCurrency": "货币",
+      "conditionAtAcquisition": "获得时状态",
+      "estimatedAge": "估计年龄",
+      "lifeStage": "生长阶段",
+      "family": "科",
+      "genus": "属",
+      "originRegion": "原产地",
+      "description": "简述",
+      "appearanceNotes": "外观记录",
+      "growthForm": "株型",
+      "matureSize": "成株尺寸",
+      "dogSafe": "对狗",
+      "catSafe": "对猫",
+      "toxicityLevel": "毒性等级",
+      "toxicParts": "有毒部位",
+      "safetyNotes": "安全备注",
+      "personalNotes": "个人笔记",
+      "whyIBoughtIt": "为什么带它回家",
+      "favoriteFeatures": "最喜欢的特点"
+    }
+  },
+  "form": {
+    "section": {
+      "basicInfo": "基本信息",
+      "acquisition": "获得",
+      "petSafety": "宠物安全",
+      "biology": "植物学信息",
+      "personalNotes": "个人笔记"
+    },
+    "error": {
+      "commonNameRequired": "常用名是唯一必填项",
+      "saveFailed": "保存失败，数据未写入。请重试。"
+    },
+    "hint": {
+      "nicknameOptional": "可空：留空时显示常用名",
+      "pendingResearch": "待查证，留空即可",
+      "spaceFromTree": "位置从现有空间中选择",
+      "sourceExample": "如：花卉市场",
+      "petSafetyRule": "未查证的资料请保持「待查证」。待查证不会被显示为安全。",
+      "toxicPartsExample": "多个部位用顿号分隔，如：叶、茎",
+      "careProfileLater": "养护要点将在后续阶段开放编辑，当前保持待查证。"
+    }
+  },
+  "plantCreate": {
+    "subtitle": "新档案",
+    "title": "新增植物",
+    "hint": "只填常用名就能建立档案，其余信息以后随时补充。",
+    "submit": "建立档案"
+  },
+  "plantEdit": {
+    "subtitle": "编辑档案",
+    "submit": "保存修改"
+  },
+  "plantDetail": {
+    "archive": "植物档案",
+    "notFound": "未找到该植物",
+    "backToList": "返回植物列表",
+    "quickActions": "快捷操作",
+    "action": {
+      "water": "浇水",
+      "observation": "观察",
+      "photo": "拍照",
+      "logCare": "记录养护"
+    },
+    "actionComingSoon": "将在后续阶段提供",
+    "tab": {
+      "overview": "概览",
+      "profile": "档案",
+      "timeline": "时间线",
+      "issues": "问题",
+      "observations": "观察记录",
+      "care": "养护记录",
+      "comingSoon": "将在后续阶段提供"
+    },
+    "overview": {
+      "now": "当前",
+      "acquired": "获得日期",
+      "safety": "宠物安全"
+    },
+    "edit": "编辑",
+    "delete": "删除植物",
+    "deleteFailed": "删除失败，档案已保留。请重试。",
+    "deleteConfirm": {
+      "title": "删除这份档案？",
+      "description": "将永久删除「{{name}}」及其全部养护记录、观察记录和照片，且无法恢复。",
+      "confirm": "删除"
+    }
+  },
+  "care": {
+    "formTitle": {
+      "create": "记录养护",
+      "edit": "编辑养护记录"
+    },
+    "typeGroup": {
+      "common": "常用",
+      "more": "更多"
+    },
+    "moreTypes": "更多类型",
+    "changeType": "换个类型",
+    "typeLocked": "类型创建后不可修改",
+    "type": {
+      "watering": "浇水",
+      "fertilizing": "施肥",
+      "pruning": "修剪",
+      "repotting": "换盆",
+      "soil_change": "换土",
+      "leaf_cleaning": "清洁叶片",
+      "pest_treatment": "病虫害处理",
+      "support_added": "添加支撑",
+      "relocation": "搬移位置",
+      "propagation": "繁殖",
+      "other": "其他"
+    },
+    "field": {
+      "dateTime": "时间",
+      "notes": "备注",
+      "amountMl": "水量（ml）",
+      "method": "方式",
+      "methodPlaceholder": "如：盆底浸水",
+      "soilConditionBefore": "浇水前基质",
+      "potWeightFeeling": "盆重感觉",
+      "wateredThrough": "是否浇透",
+      "drainageObserved": "排水情况",
+      "productName": "肥料",
+      "dilution": "稀释比例",
+      "dilutionPlaceholder": "如：1:1000",
+      "fromPotSize": "原盆尺寸",
+      "toPotSize": "新盆尺寸",
+      "soilMix": "基质配比",
+      "rootCondition": "根系状态",
+      "fromSpace": "原位置",
+      "toSpace": "新位置",
+      "reason": "原因",
+      "reasonPlaceholder": "如：光照太强",
+      "photos": "照片",
+      "rootPhotos": "换盆根部照片"
+    },
+    "soil": {
+      "dry": "干",
+      "slightly_moist": "微潮",
+      "moist": "潮",
+      "wet": "湿"
+    },
+    "potWeight": {
+      "very_light": "很轻",
+      "light": "偏轻",
+      "moderate": "适中",
+      "heavy": "偏重"
+    },
+    "wateredThrough": "浇透",
+    "notWateredThrough": "未浇透",
+    "waterDetailsHint": "基质状态、盆重、是否浇透，往往比精确水量更有参考价值。全部可留空。",
+    "quickWaterDone": "已记录浇水",
+    "addDetails": "添加详情",
+    "submit": "保存",
+    "saveFailed": "保存失败，数据未写入。请重试。",
+    "relocationHint": "搬移会同时记录历史并更新当前位置。补录过去时间的搬移不会改变植物当前位置。",
+    "relocationTargetRequired": "请选择新位置",
+    "history": {
+      "empty": "还没有养护记录。",
+      "edit": "编辑",
+      "delete": "删除"
+    },
+    "deleteConfirm": {
+      "title": "删除这条记录？",
+      "description": "「{{type}}」记录删除后无法恢复。",
+      "confirm": "删除"
+    },
+    "deleteFailed": "删除失败，记录已保留。请重试。",
+    "rootPhotosHint": "记录根系状态的细节照片"
+  },
+  "observation": {
+    "formTitle": {
+      "create": "记录观察",
+      "edit": "编辑观察记录"
+    },
+    "typeGroup": {
+      "growth": "生长",
+      "problems": "变化与问题",
+      "recovery": "恢复",
+      "other": "其他"
+    },
+    "moreTypes": "更多类型",
+    "changeType": "换个类型",
+    "typeLocked": "类型创建后不可修改",
+    "resolveLocked": "解决问题：系统将新增一条「恢复」记录",
+    "type": {
+      "new_shoot": "新芽",
+      "new_leaf": "新叶",
+      "leaf_unfurling": "展叶",
+      "flowering": "开花",
+      "growth": "生长",
+      "yellow_leaf": "黄叶",
+      "brown_tip": "焦尖",
+      "leaf_drop": "落叶",
+      "wilting": "萎蔫",
+      "pest": "虫害",
+      "disease": "病害",
+      "stretching": "徒长",
+      "damage": "损伤",
+      "recovery": "恢复",
+      "other": "其他"
+    },
+    "field": {
+      "dateTime": "时间",
+      "severity": "严重程度",
+      "progress": "变化",
+      "description": "描述",
+      "hypothesis": "我的猜测",
+      "actionTaken": "采取的行动",
+      "followUpDate": "复查日期",
+      "result": "结果",
+      "conclusion": "结论",
+      "confidence": "确信度",
+      "photos": "照片"
+    },
+    "severity": {
+      "none": "无",
+      "low": "轻微",
+      "medium": "中等",
+      "high": "严重",
+      "unknown": "未知"
+    },
+    "progress": {
+      "worse": "恶化",
+      "unchanged": "无变化",
+      "improving": "好转中",
+      "recovered": "已恢复",
+      "unknown": "未知"
+    },
+    "confidence": {
+      "low": "低",
+      "medium": "中",
+      "high": "高"
+    },
+    "trackIssue": "跟踪此问题",
+    "trackIssueHint": "将生成一条问题跟踪，之后可添加跟进记录。",
+    "hypothesisPlaceholder": "如：可能是浇水过频",
+    "actionPlaceholder": "如：移到散射光处，暂停浇水",
+    "followUpDateHint": "仅保存与显示，本阶段不会提醒。",
+    "learningTitle": "我学到了什么",
+    "conclusionPlaceholder": "如：焦尖多半是空气太干",
+    "quickDone": "已记录观察",
+    "addDetails": "添加详情",
+    "submit": "保存",
+    "saveFailed": "保存失败，数据未写入。请重试。",
+    "inIssue": "问题",
+    "history": {
+      "empty": "还没有观察记录。",
+      "edit": "编辑",
+      "delete": "删除",
+      "wasStatus": "当时状态："
+    },
+    "deleteConfirm": {
+      "title": "删除这条观察？",
+      "description": "「{{type}}」观察记录删除后无法恢复。",
+      "confirm": "删除"
+    },
+    "deleteFailed": "删除失败，记录已保留。请重试。"
+  },
+  "issue": {
+    "status": {
+      "open": "进行中",
+      "monitoring": "观察中",
+      "resolved": "已解决"
+    },
+    "firstObserved": "首次发现",
+    "latestUpdate": "最近更新",
+    "nextFollowUp": "下次复查",
+    "nextCheck": "下次检查：",
+    "active": {
+      "empty": "没有进行中的问题。"
+    },
+    "followUpAction": "记录跟进",
+    "resolveAction": "解决问题",
+    "followUpHistory": "跟进记录",
+    "followUpFormTitle": "记录跟进",
+    "resolveFormTitle": "解决问题",
+    "notFound": "未找到该问题",
+    "backToPlant": "返回植物档案"
+  },
+  "photo": {
+    "alt": "植物照片",
+    "uploading": "上传中",
+    "removeFromSelection": "从选择中移除（不删除照片）",
+    "error": {
+      "heic": "暂不支持 HEIC/HEIF 格式，请转换为 JPEG / PNG / WebP 后上传",
+      "unsupported": "仅支持 JPEG / PNG / WebP 格式",
+      "uploadFailed": "上传失败，请重试"
+    },
+    "isCover": "封面",
+    "setCover": "设为封面",
+    "removeCover": "移除封面",
+    "coverFailed": "设置封面失败，请重试",
+    "coverRemoveFailed": "移除封面失败，请重试",
+    "delete": "删除",
+    "deleteFailed": "删除失败，数据已保留。请重试。",
+    "deletePermanent": {
+      "title": "永久删除这张照片？",
+      "description": "将同时清除它作为封面、养护记录、观察记录中的全部引用，且无法恢复。共 {{count}} 处引用。",
+      "confirm": "永久删除"
+    },
+    "reference": {
+      "cover": "作为封面",
+      "careLogs": "养护记录引用",
+      "observations": "观察记录引用",
+      "rootPhotos": "换盆根部照片"
+    },
+    "libraryEmpty": "还没有照片。从上方「拍照」或表单里的「添加图片」上传第一张。",
+    "quickDone": "照片已加入档案",
+    "coverTitle": "封面照片",
+    "addCover": "添加封面",
+    "changeCover": "更换封面",
+    "libraryTitle": "照片库"
+  },
+  "timeline": {
+    "filterLabel": "时间线筛选",
+    "filter": {
+      "all": "全部",
+      "care": "养护",
+      "observation": "观察",
+      "photos": "照片"
+    },
+    "kind": {
+      "acquired": "获得",
+      "photo": "照片"
+    },
+    "acquiredTitle": "这盆植物来到我的生活",
+    "photoTitle": "照片",
+    "source": "来源：{{source}}",
+    "empty": "还没有任何时间线事件"
+  },
+  "settings": {
+    "title": "设置",
+    "yourArchive": "你的档案",
+    "plants": "植物",
+    "careRecords": "养护记录",
+    "observations": "观察记录",
+    "photos": "照片",
+    "approxStorage": "照片约占 {{mb}} MB",
+    "backup": "备份",
+    "exportExplanation": "导出包含植物档案、养护记录、观察记录和原始照片，可用于长期备份。",
+    "exportButton": "导出全部数据",
+    "preparing": "正在准备备份…",
+    "ready": "备份已就绪",
+    "failed": "导出失败",
+    "blockedTitle": "无法导出",
+    "blockedHint": "数据存在引用问题，已停止导出。请先修复以下问题：",
+    "lastExport": "上次导出：{{date}}",
+    "notUploadedHint": "全部文件均在本机浏览器生成，不会上传到任何服务器。"
+  }
+}

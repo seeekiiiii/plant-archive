@@ -1,0 +1,428 @@
+{
+  "app": {
+    "name": "Plant Archive",
+    "tagline": "A Personal Digital Herbarium",
+    "footer": "Data is stored locally in your browser"
+  },
+  "nav": {
+    "plants": "Plants",
+    "newPlant": "New Plant",
+    "settings": "Settings"
+  },
+  "common": {
+    "loading": "Loading…",
+    "loadError": "Failed to load data, please retry",
+    "cancel": "Cancel",
+    "close": "Close",
+    "working": "Working…",
+    "unspecified": "Unspecified",
+    "pendingResearch": "Needs research"
+  },
+  "plants": {
+    "subtitle": "The plants living with us",
+    "title": "My Plants",
+    "filter": {
+      "space": "Filter by space",
+      "allSpaces": "All spaces",
+      "safety": "Filter by pet safety",
+      "allSafety": "All safety levels"
+    },
+    "sortLabel": "Sort",
+    "sort": {
+      "name": "Name",
+      "recentlyAdded": "Recently added",
+      "recentlyUpdated": "Recently updated"
+    },
+    "view": {
+      "grid": "Grid",
+      "list": "List"
+    },
+    "empty": {
+      "title": "No plant archives yet",
+      "hint": "When a new plant comes home, start its first archive."
+    },
+    "noResult": "No plants match the current filters"
+  },
+  "plant": {
+    "space": "Space",
+    "spaceUnassigned": "No space assigned",
+    "petSafety": {
+      "unknown": "Safety needs research",
+      "safe": "Pet safe",
+      "unsafe": "Risk to pets"
+    },
+    "toxicity": {
+      "none": "Non-toxic",
+      "mild": "Mild",
+      "moderate": "Moderate",
+      "severe": "Severe",
+      "unknown": "Unknown"
+    },
+    "lifeStage": {
+      "seedling": "Seedling",
+      "juvenile": "Juvenile",
+      "mature": "Mature",
+      "flowering": "Flowering",
+      "dormant": "Dormant",
+      "unknown": "Unknown"
+    },
+    "field": {
+      "commonName": "Common name",
+      "nickname": "Nickname",
+      "scientificName": "Scientific name",
+      "cultivar": "Cultivar",
+      "acquiredDate": "Acquired date",
+      "source": "Source",
+      "purchasePrice": "Purchase price",
+      "purchaseCurrency": "Currency",
+      "conditionAtAcquisition": "Condition at acquisition",
+      "estimatedAge": "Estimated age",
+      "lifeStage": "Life stage",
+      "family": "Family",
+      "genus": "Genus",
+      "originRegion": "Origin region",
+      "description": "Description",
+      "appearanceNotes": "Appearance notes",
+      "growthForm": "Growth form",
+      "matureSize": "Mature size",
+      "dogSafe": "For dogs",
+      "catSafe": "For cats",
+      "toxicityLevel": "Toxicity level",
+      "toxicParts": "Toxic parts",
+      "safetyNotes": "Safety notes",
+      "personalNotes": "Personal notes",
+      "whyIBoughtIt": "Why I brought it home",
+      "favoriteFeatures": "Favorite features"
+    }
+  },
+  "form": {
+    "section": {
+      "basicInfo": "Basic Info",
+      "acquisition": "Acquisition",
+      "petSafety": "Pet Safety",
+      "biology": "Biology",
+      "personalNotes": "Personal Notes"
+    },
+    "error": {
+      "commonNameRequired": "Common name is the only required field",
+      "saveFailed": "Save failed, nothing was written. Please retry."
+    },
+    "hint": {
+      "nicknameOptional": "Optional: falls back to common name",
+      "pendingResearch": "Needs research, leave empty",
+      "spaceFromTree": "Choose from existing spaces",
+      "sourceExample": "e.g. flower market",
+      "petSafetyRule": "Keep unresearched entries as \"needs research\". They will never be shown as safe.",
+      "toxicPartsExample": "Separate parts with commas: leaves, stems",
+      "careProfileLater": "Care profile editing arrives in a later phase; it stays unresearched for now."
+    }
+  },
+  "plantCreate": {
+    "subtitle": "New archive",
+    "title": "New Plant",
+    "hint": "A common name is all you need; everything else can wait.",
+    "submit": "Create archive"
+  },
+  "plantEdit": {
+    "subtitle": "Edit archive",
+    "submit": "Save changes"
+  },
+  "plantDetail": {
+    "archive": "Plant Archive",
+    "notFound": "Plant not found",
+    "backToList": "Back to plants",
+    "quickActions": "Quick actions",
+    "action": {
+      "water": "Water",
+      "observation": "Observation",
+      "photo": "Photo",
+      "logCare": "Log Care"
+    },
+    "actionComingSoon": "Coming in a later phase",
+    "tab": {
+      "overview": "Overview",
+      "profile": "Profile",
+      "timeline": "Timeline",
+      "issues": "Issues",
+      "observations": "Observations",
+      "care": "Care",
+      "comingSoon": "Coming in a later phase"
+    },
+    "overview": {
+      "now": "Current",
+      "acquired": "Acquired",
+      "safety": "Pet Safety"
+    },
+    "edit": "Edit",
+    "delete": "Delete plant",
+    "deleteFailed": "Delete failed, the archive is preserved. Please retry.",
+    "deleteConfirm": {
+      "title": "Delete this archive?",
+      "description": "This permanently deletes \"{{name}}\" with all care logs, observations and photos. It cannot be undone.",
+      "confirm": "Delete"
+    }
+  },
+  "care": {
+    "formTitle": {
+      "create": "Log Care",
+      "edit": "Edit Care Log"
+    },
+    "typeGroup": {
+      "common": "Common",
+      "more": "More"
+    },
+    "moreTypes": "More types",
+    "changeType": "Change type",
+    "typeLocked": "Type cannot be changed after creation",
+    "type": {
+      "watering": "Watering",
+      "fertilizing": "Fertilizing",
+      "pruning": "Pruning",
+      "repotting": "Repotting",
+      "soil_change": "Soil change",
+      "leaf_cleaning": "Leaf cleaning",
+      "pest_treatment": "Pest treatment",
+      "support_added": "Support added",
+      "relocation": "Relocation",
+      "propagation": "Propagation",
+      "other": "Other"
+    },
+    "field": {
+      "dateTime": "Date & time",
+      "notes": "Notes",
+      "amountMl": "Amount (ml)",
+      "method": "Method",
+      "methodPlaceholder": "e.g. bottom watering",
+      "soilConditionBefore": "Soil before watering",
+      "potWeightFeeling": "Pot weight feeling",
+      "wateredThrough": "Watered through",
+      "drainageObserved": "Drainage observed",
+      "productName": "Fertilizer",
+      "dilution": "Dilution",
+      "dilutionPlaceholder": "e.g. 1:1000",
+      "fromPotSize": "From pot size",
+      "toPotSize": "To pot size",
+      "soilMix": "Soil mix",
+      "rootCondition": "Root condition",
+      "fromSpace": "From space",
+      "toSpace": "To space",
+      "reason": "Reason",
+      "reasonPlaceholder": "e.g. too much direct light",
+      "photos": "Photos",
+      "rootPhotos": "Root photos"
+    },
+    "soil": {
+      "dry": "Dry",
+      "slightly_moist": "Slightly moist",
+      "moist": "Moist",
+      "wet": "Wet"
+    },
+    "potWeight": {
+      "very_light": "Very light",
+      "light": "Light",
+      "moderate": "Moderate",
+      "heavy": "Heavy"
+    },
+    "wateredThrough": "Watered through",
+    "notWateredThrough": "Not watered through",
+    "waterDetailsHint": "Soil condition, pot weight and whether it drained through are often more useful than exact milliliters. All optional.",
+    "quickWaterDone": "Watering logged",
+    "addDetails": "Add details",
+    "submit": "Save",
+    "saveFailed": "Save failed, nothing was written. Please retry.",
+    "relocationHint": "Relocation records history and updates the current position together. Backdating a relocation will not change the plant's current position.",
+    "relocationTargetRequired": "Please choose the new space",
+    "history": {
+      "empty": "No care logs yet.",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "deleteConfirm": {
+      "title": "Delete this entry?",
+      "description": "The \"{{type}}\" entry cannot be restored once deleted.",
+      "confirm": "Delete"
+    },
+    "deleteFailed": "Delete failed, the entry is preserved. Please retry.",
+    "rootPhotosHint": "Close-up photos of the root system"
+  },
+  "observation": {
+    "formTitle": {
+      "create": "Log Observation",
+      "edit": "Edit Observation"
+    },
+    "typeGroup": {
+      "growth": "Growth",
+      "problems": "Changes & Problems",
+      "recovery": "Recovery",
+      "other": "Other"
+    },
+    "moreTypes": "More types",
+    "changeType": "Change type",
+    "typeLocked": "Type cannot be changed after creation",
+    "resolveLocked": "Resolving adds a new \"Recovery\" observation",
+    "type": {
+      "new_shoot": "New shoot",
+      "new_leaf": "New leaf",
+      "leaf_unfurling": "Leaf unfurling",
+      "flowering": "Flowering",
+      "growth": "Growth",
+      "yellow_leaf": "Yellow leaf",
+      "brown_tip": "Brown tip",
+      "leaf_drop": "Leaf drop",
+      "wilting": "Wilting",
+      "pest": "Pest",
+      "disease": "Disease",
+      "stretching": "Stretching",
+      "damage": "Damage",
+      "recovery": "Recovery",
+      "other": "Other"
+    },
+    "field": {
+      "dateTime": "Date & time",
+      "severity": "Severity",
+      "progress": "Progress",
+      "description": "Description",
+      "hypothesis": "My hypothesis",
+      "actionTaken": "Action taken",
+      "followUpDate": "Next check date",
+      "result": "Result",
+      "conclusion": "Conclusion",
+      "confidence": "Confidence",
+      "photos": "Photos"
+    },
+    "severity": {
+      "none": "None",
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High",
+      "unknown": "Unknown"
+    },
+    "progress": {
+      "worse": "Worse",
+      "unchanged": "Unchanged",
+      "improving": "Improving",
+      "recovered": "Recovered",
+      "unknown": "Unknown"
+    },
+    "confidence": {
+      "low": "Low",
+      "medium": "Medium",
+      "high": "High"
+    },
+    "trackIssue": "Track this issue",
+    "trackIssueHint": "Creates an issue to follow over time.",
+    "hypothesisPlaceholder": "e.g. maybe watering too often",
+    "actionPlaceholder": "e.g. moved to bright indirect light, paused watering",
+    "followUpDateHint": "Saved and shown only — no reminders in this phase.",
+    "learningTitle": "What I learned",
+    "conclusionPlaceholder": "e.g. brown tips are usually dry air",
+    "quickDone": "Observation logged",
+    "addDetails": "Add details",
+    "submit": "Save",
+    "saveFailed": "Save failed, nothing was written. Please retry.",
+    "inIssue": "Issue",
+    "history": {
+      "empty": "No observations yet.",
+      "edit": "Edit",
+      "delete": "Delete",
+      "wasStatus": "At the time:"
+    },
+    "deleteConfirm": {
+      "title": "Delete this observation?",
+      "description": "The \"{{type}}\" observation cannot be restored once deleted.",
+      "confirm": "Delete"
+    },
+    "deleteFailed": "Delete failed, the entry is preserved. Please retry."
+  },
+  "issue": {
+    "status": {
+      "open": "Open",
+      "monitoring": "Monitoring",
+      "resolved": "Resolved"
+    },
+    "firstObserved": "First observed",
+    "latestUpdate": "Latest update",
+    "nextFollowUp": "Next follow-up",
+    "nextCheck": "Next check:",
+    "active": {
+      "empty": "No active issues."
+    },
+    "followUpAction": "Follow-up",
+    "resolveAction": "Resolve Issue",
+    "followUpHistory": "Follow-up History",
+    "followUpFormTitle": "Add Follow-up",
+    "resolveFormTitle": "Resolve Issue",
+    "notFound": "Issue not found",
+    "backToPlant": "Back to plant archive"
+  },
+  "photo": {
+    "alt": "Plant photo",
+    "uploading": "Uploading…",
+    "removeFromSelection": "Remove from selection (photo is kept)",
+    "error": {
+      "heic": "HEIC/HEIF is not supported yet. Please convert to JPEG / PNG / WebP.",
+      "unsupported": "Only JPEG / PNG / WebP are supported.",
+      "uploadFailed": "Upload failed. Please try again."
+    },
+    "isCover": "Cover",
+    "setCover": "Set as cover",
+    "removeCover": "Remove cover",
+    "coverFailed": "Failed to set cover. Please try again.",
+    "coverRemoveFailed": "Failed to remove cover. Please try again.",
+    "delete": "Delete",
+    "deleteFailed": "Delete failed; data was kept. Please try again.",
+    "deletePermanent": {
+      "title": "Permanently delete this photo?",
+      "description": "All references (cover, care logs, observations) will be removed too, and this cannot be undone. {{count}} total reference(s).",
+      "confirm": "Delete permanently"
+    },
+    "reference": {
+      "cover": "As cover",
+      "careLogs": "Care log references",
+      "observations": "Observation references",
+      "rootPhotos": "Repotting root photos"
+    },
+    "libraryEmpty": "No photos yet. Upload the first one via Quick Photo or the form's photo picker.",
+    "quickDone": "Photo added to archive",
+    "coverTitle": "Cover photo",
+    "addCover": "Add cover",
+    "changeCover": "Change cover",
+    "libraryTitle": "Photo library"
+  },
+  "timeline": {
+    "filterLabel": "Timeline filter",
+    "filter": {
+      "all": "All",
+      "care": "Care",
+      "observation": "Observations",
+      "photos": "Photos"
+    },
+    "kind": {
+      "acquired": "Acquired",
+      "photo": "Photo"
+    },
+    "acquiredTitle": "This plant came into my life",
+    "photoTitle": "Photo",
+    "source": "Source: {{source}}",
+    "empty": "No timeline events yet"
+  },
+  "settings": {
+    "title": "Settings",
+    "yourArchive": "Your Archive",
+    "plants": "Plants",
+    "careRecords": "Care records",
+    "observations": "Observations",
+    "photos": "Photos",
+    "approxStorage": "Approximate photo storage: {{mb}} MB",
+    "backup": "Backup",
+    "exportExplanation": "Exports your plant profiles, care records, observations, and original photos for a durable long-term backup.",
+    "exportButton": "Export all data",
+    "preparing": "Preparing backup…",
+    "ready": "Backup ready",
+    "failed": "Export failed",
+    "blockedTitle": "Cannot export",
+    "blockedHint": "The data has integrity issues, so the export was stopped. Please fix the following first:",
+    "lastExport": "Last export: {{date}}",
+    "notUploadedHint": "Everything is generated locally in your browser; nothing is uploaded to any server."
+  }
+}
